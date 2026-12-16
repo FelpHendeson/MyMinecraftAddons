@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ferramentas Rústicas RP",
+    "description": "Modelos 3D, texturas e ícones das Ferramentas Rústicas.",
+    "uuid": "29981003-171a-4847-bdb9-67da9ba52a71",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 10]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "98ad538f-8f49-450a-aa8e-7a5b72175682",
+      "version": [0, 1, 0]
+    }
+  ]
+}

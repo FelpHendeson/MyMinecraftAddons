@@ -1,0 +1,12 @@
+pack.name=Ferramentas Rústicas RP
+pack.description=Ferramentas 3D de madeira e pedra.
+item.rusticas:espada_de_madeira=Espada de Madeira Rústica
+item.rusticas:picareta_de_madeira=Picareta de Madeira Rústica
+item.rusticas:machado_de_madeira=Machado de Madeira Rústica
+item.rusticas:pa_de_madeira=Pá de Madeira Rústica
+item.rusticas:enxada_de_madeira=Enxada de Madeira Rústica
+item.rusticas:espada_de_pedra=Espada de Pedra Rústica
+item.rusticas:picareta_de_pedra=Picareta de Pedra Rústica
+item.rusticas:machado_de_pedra=Machado de Pedra Rústica
+item.rusticas:pa_de_pedra=Pá de Pedra Rústica
+item.rusticas:enxada_de_pedra=Enxada de Pedra Rústica

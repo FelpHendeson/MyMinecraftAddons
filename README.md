@@ -9,6 +9,7 @@ O repositório não pertence a um único addon. Ele deve guardar ideias, documen
 Cada addon deve ficar em uma pasta própria dentro de `addons/`:
 
 - `addons/riftborn/`: primeiro addon ativo do workspace.
+- `addons/ferramentas_rusticas/`: ferramentas 3D de madeira e pedra (attachables).
 - `addons/nome_do_addon/`: padrão para futuros projetos.
 
 Arquivos funcionais de um addon, quando existirem, devem ficar somente dentro da pasta do próprio projeto. Nenhum addon deve colocar manifests, itens, receitas, texturas, scripts, mobs ou packs diretamente na raiz do repositório.

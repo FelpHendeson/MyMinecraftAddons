@@ -1,0 +1,12 @@
+pack.name=Rustic Tools RP
+pack.description=3D wooden and stone tools.
+item.rusticas:espada_de_madeira=Rustic Wooden Sword
+item.rusticas:picareta_de_madeira=Rustic Wooden Pickaxe
+item.rusticas:machado_de_madeira=Rustic Wooden Axe
+item.rusticas:pa_de_madeira=Rustic Wooden Shovel
+item.rusticas:enxada_de_madeira=Rustic Wooden Hoe
+item.rusticas:espada_de_pedra=Rustic Stone Sword
+item.rusticas:picareta_de_pedra=Rustic Stone Pickaxe
+item.rusticas:machado_de_pedra=Rustic Stone Axe
+item.rusticas:pa_de_pedra=Rustic Stone Shovel
+item.rusticas:enxada_de_pedra=Rustic Stone Hoe
