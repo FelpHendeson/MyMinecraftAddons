@@ -1,0 +1,36 @@
+{
+  "resource_pack_name": "Ferramentas Rusticas RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rusticas_espada_de_madeira": {
+      "textures": "textures/items/rusticas/espada_de_madeira"
+    },
+    "rusticas_picareta_de_madeira": {
+      "textures": "textures/items/rusticas/picareta_de_madeira"
+    },
+    "rusticas_machado_de_madeira": {
+      "textures": "textures/items/rusticas/machado_de_madeira"
+    },
+    "rusticas_pa_de_madeira": {
+      "textures": "textures/items/rusticas/pa_de_madeira"
+    },
+    "rusticas_enxada_de_madeira": {
+      "textures": "textures/items/rusticas/enxada_de_madeira"
+    },
+    "rusticas_espada_de_pedra": {
+      "textures": "textures/items/rusticas/espada_de_pedra"
+    },
+    "rusticas_picareta_de_pedra": {
+      "textures": "textures/items/rusticas/picareta_de_pedra"
+    },
+    "rusticas_machado_de_pedra": {
+      "textures": "textures/items/rusticas/machado_de_pedra"
+    },
+    "rusticas_pa_de_pedra": {
+      "textures": "textures/items/rusticas/pa_de_pedra"
+    },
+    "rusticas_enxada_de_pedra": {
+      "textures": "textures/items/rusticas/enxada_de_pedra"
+    }
+  }
+}

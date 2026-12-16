@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ferramentas Rústicas BP",
+    "description": "Ferramentas 3D de madeira e pedra (espada, picareta, machado, pá e enxada).",
+    "uuid": "f523cfe6-a6c9-48bb-acdd-7d7436dde10e",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 10]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "875d4665-89be-4910-9116-0762b6ecf974",
+      "version": [0, 1, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f85b27c0-bb45-4373-aea6-3371db24b66b",
+      "entry": "scripts/main.js",
+      "version": [0, 1, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "29981003-171a-4847-bdb9-67da9ba52a71",
+      "version": [0, 1, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ]
+}
